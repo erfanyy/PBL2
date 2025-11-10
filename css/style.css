@@ -1,0 +1,226 @@
+:root {
+    --inlet-orange: #F58634;
+    --inlet-orange-light: #FFF0E6;
+    --inlet-dark: #212529;
+}
+
+main {
+    padding-top: 4rem;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #FFFFFF;
+}
+
+.btn-primary-orange {
+    background-color: var(--inlet-orange);
+    border-color: var(--inlet-orange);
+    color: #FFFFFF;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary-orange:hover {
+    background-color: #d16a1e;
+    border-color: #d16a1e;
+    color: #FFFFFF;
+    transform: scale(1.05);
+}
+
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../uploads/Politeknik-Negeri-Malang.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    min-height: 700px;
+    color: #FFFFFF;
+    position: relative;
+}
+
+.hero-tagline {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--inlet-orange);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    max-width: 800px;
+    margin-bottom: 1rem;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin-bottom: 2rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.hero-buttons .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-right: 1rem;
+}
+
+.btn-light-outline {
+    border: 2px solid #FFFFFF;
+    color: #FFFFFF;
+    background-color: transparent;
+}
+.btn-light-outline:hover {
+    background-color: #FFFFFF;
+    color: var(--inlet-dark);
+}
+
+.hero-stats {
+    position: absolute;
+    bottom: 2rem;
+    left: 2rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+}
+
+.stat-card {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 8px;
+}
+.stat-card h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--inlet-orange);
+}
+.stat-card p {
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin: 0;
+}
+
+.about-images {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.about-images img:first-child {
+    grid-row: 1 / span 2;
+}
+.about-youtube-link {
+    background-color: var(--inlet-orange);
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+.about-youtube-link:hover {
+    background-color: #d16a1e;
+    color: white;
+    transform: scale(1.05);
+}
+.about-youtube-link i {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.bg-light-orange {
+    background-color: var(--inlet-orange-light);
+}
+
+.team-card, .product-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+.team-card:hover, .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+.team-card img, .product-card img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.partner-logo {
+    max-height: 60px;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+.partner-logo:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.badge.bg-primary-orange-light {
+    background-color: var(--inlet-orange-light);
+    color: var(--inlet-orange);
+    font-weight: 700;
+}
+
+.pilar-card {
+    border: 1px solid #e9ecef;
+    border-top: 4px solid var(--inlet-orange);
+    border-radius: 8px;
+    padding: 1rem;
+}
+.pilar-icon {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 1rem;
+}
+.pilar-list {
+    font-size: 0.9rem;
+    text-align: left;
+    padding-left: 1.2rem;
+    color: #6c757d;
+}
+
+.map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 10px solid white;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+}
+.map-container iframe {
+    display: block;
+}
+
+.footer-link {
+    color: #adb5bd !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.footer-link:hover {
+    color: #FFFFFF !important;
+    text-decoration: underline;
+    padding-left: 5px;
+}
+.text-primary-orange {
+    color: var(--inlet-orange) !important;
+}
